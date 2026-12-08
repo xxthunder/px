@@ -2,6 +2,37 @@
 
 ---
 
+## v0.13.2 — 2026-12-08
+
+### Improvements
+- Refreshed locked dependencies:
+  - `click` 8.5.0 -> 8.5.1
+  - `coverage` 7.16.2, 7.17.0 -> 7.16.2, 7.18.0
+  - `cryptography` 50.0.2 -> 51.0.1
+  - `decorator` 5.3.1 -> 5.3.2
+  - `exceptiongroup` 1.3.1 -> 1.3.2
+  - `filelock` 4.1.0, 4.2.4 -> 4.1.0, 4.3.3
+  - `importlib-metadata` 10.0.0, 9.0.1 -> 10.2.0, 9.0.1
+  - `lazy-importer` not locked -> 0.1.0
+  - `librt` 0.16.0 -> 0.17.0
+  - `mypy` 2.4.0 -> 2.4.1
+  - `mypy-extensions` 1.1.0 -> 1.2.0
+  - `nodeenv` 1.11.0 -> 1.12.0
+  - `packaging` 26.3 -> 26.4
+  - `platformdirs` 4.12.4, 4.13.5 -> 4.12.4, 4.14.9
+  - `pymcurl` 8.23.0.3 -> 8.23.0.4
+  - `pyspnego` 0.12.4 -> 0.13.0
+  - `pytest` 9.1.1 -> 9.2.0
+  - `python-discovery` 1.6.4 -> 1.9.10
+  - `pyyaml` 6.0.3 -> 6.0.4
+  - `quickjs-ng` 0.17.0.2 -> 0.18.0.2
+  - `virtualenv` 21.14.13 -> 21.16.0
+  - `winloop` 0.8.0 -> 0.8.4
+- Updated standalone binaries and Docker images from CPython 3.13.17
+  to the newest published CPython 3.14.11 patch release.
+
+---
+
 ## v0.13.1 — 2026-10-31
 
 ### Improvements
