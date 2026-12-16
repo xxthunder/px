@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "px-proxy"
-version = "0.13.1"
+version = "0.13.2"
 description = "An HTTP proxy server to automatically authenticate through an NTLM proxy"
 authors = [
   {name = "Ganesh Viswanathan", email = "dev@genotrance.com"}
@@ -35,10 +35,10 @@ dependencies = [
     "keyrings.alt",
     "netaddr",
     "psutil",
-    "pymcurl>=8.23.0.3",
+    "pymcurl>=8.23.0.4",
     "pyspnego",
     "python-dotenv",
-    "quickjs-ng>=0.17.0.2",
+    "quickjs-ng>=0.18.0.2",
     "uvloop>=0.21.0; sys_platform != 'win32'",
     "winloop>=0.6.0; sys_platform == 'win32'",
 ]
